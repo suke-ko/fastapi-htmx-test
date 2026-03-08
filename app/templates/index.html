@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>FastAPI + HTMX + Jinja2</title>
+    <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+</head>
+
+<body>
+    <h1>{{ title }}</h1> <button hx-get="/hello" hx-target="#result">ボタンを押してね</button>
+    <div id="result"></div>
+</body>
+
+</html>
